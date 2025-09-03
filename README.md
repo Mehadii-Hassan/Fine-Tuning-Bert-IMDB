@@ -51,7 +51,7 @@ It uses HuggingFace <code>transformers</code>, <code>datasets</code>, and <code>
 
 <pre>
 fine-tuning-bert-imdb/
-├── finetuning.ipynb          ← Training script
+├── Finetuning.ipynb          ← Training script
 ├── requirements.txt          ← Dependencies
 ├── README.md                 ← Documentation
 └── results/                  ← Saved fine-tuned model & tokenizer
