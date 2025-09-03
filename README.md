@@ -92,7 +92,6 @@ fine-tuning-bert-imdb/
 
 <p>
 Created by <strong>Mehadi Hassan</strong> as part of HuggingFace NLP learning projects.  
-Special thanks to 🤗 HuggingFace for the amazing ecosystem.
 </p>
 
 <hr>
